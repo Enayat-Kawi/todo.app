@@ -10,5 +10,5 @@ you need Python 3. Run: python todo.py
 ## What I learned
 - how to store the users info in a file
 - improve my debugging skill through considering mistakes from user
-- how to
+- how to use things what I learned, in a real mini.project 
 
